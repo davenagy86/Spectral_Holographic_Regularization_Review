@@ -50,4 +50,4 @@ The numerical prefactor audit addresses the accessible arXiv:2210.02629v3 equati
 - M. Henningson and K. Skenderis, JHEP **07**, 023 (1998), https://doi.org/10.1088/1126-6708/1998/07/023
 - D. V. Vassilevich, Phys. Rep. **388**, 279–360 (2003), https://doi.org/10.1016/j.physrep.2003.09.002
 
-
+Code and generated outputs are released under the MIT license
